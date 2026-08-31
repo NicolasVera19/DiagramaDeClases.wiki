@@ -1,7 +1,9 @@
-#Contexto
-Este es el taller de diagrama de clases
+# Contexto
 
-#Integrantes
+Este es el taller de diagrama de clases.
 
-|CODIGO----|NOMBRE------|
-|2220221004|Nicolas Vera|
+# Integrantes
+
+| CÓDIGO | NOMBRE |
+|--------|--------|
+| 2220221004 | Nicolas Vera |
