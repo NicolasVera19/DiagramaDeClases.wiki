@@ -1,1 +1,1 @@
-<img width="1536" height="1024" alt="robot" src="https://github.com/user-attachments/assets/25db55b2-b943-46b8-8dff-2d740c8f803f" />
+<img width="1536" height="1024" alt="Diagrama robot" src="https://github.com/user-attachments/assets/b63e19cd-c68a-4408-b61d-dac19dc1ceb5" />
